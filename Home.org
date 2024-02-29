@@ -4,20 +4,26 @@ Contamos con una suite de productos enfocados en la gestión inteligente de docu
 
 * Productos 
 
-** Archivox
+* Archivox
 
-
-*** Gestión de Archivo Electrónico
+Gestión de Archivo Electrónico
 Centraliza los documentos que se producen a diario en tu organización, asegurando la gestión, integridad, disponibilidad, control y perdurabilidad de la misma
 
-** Tramitex
+* Tramitex
 
-*** Gestión integrada de correspondencia
+Gestión integrada de correspondencia
 Permite la radicación de correspondencia de entrada y salida. Administra PQRSD tanto en soportes físicos como digitales y centraliza e integra la gestión de correspondencia
+
+** ![image](https://github.com/DanigU24/Documentaci-n-SGDEA/assets/158587847/00bd12b1-4b70-4f0d-ac9a-ac8846c14a74)
+![image](https://github.com/DanigU24/Documentaci-n-SGDEA/assets/158587847/a8cad996-07a3-4434-8837-09c71ee470b3)
+![image](https://github.com/DanigU24/Documentaci-n-SGDEA/assets/158587847/b76ef72d-5090-4f7b-a145-ea537dabcf38)
+
+
+
 
 ** Procesox
 
-*** Gestión de Procesos
+Gestión de Procesos
 Es una herramienta de automatización de procesos. Le ayuda a planificar sus procesos cotidianos para identificar y eliminar los cuellos de botella, controlar los costos de su empresa, hacer sus procesos del día a día lo más eficiente posible, y garantizar la eficacia de las personas que participan en ellos
 
 
