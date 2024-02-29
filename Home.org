@@ -1,0 +1,29 @@
+* Bienvenidos a la Documentaci-n SGDEA de IOIP.
+
+** Contamos con una suite de productos enfocados en la gestión inteligente de documentos electrónicos, generados tanto en los procesos de negocio como en las tareas de digitalización.
+
+* Productos 
+
+** Archivox
+
+
+*** Gestión de Archivo Electrónico
+Centraliza los documentos que se producen a diario en tu organización, asegurando la gestión, integridad, disponibilidad, control y perdurabilidad de la misma
+
+** Tramitex
+
+*** Gestión integrada de correspondencia
+Permite la radicación de correspondencia de entrada y salida. Administra PQRSD tanto en soportes físicos como digitales y centraliza e integra la gestión de correspondencia
+
+** Procesox
+
+*** Gestión de Procesos
+Es una herramienta de automatización de procesos. Le ayuda a planificar sus procesos cotidianos para identificar y eliminar los cuellos de botella, controlar los costos de su empresa, hacer sus procesos del día a día lo más eficiente posible, y garantizar la eficacia de las personas que participan en ellos
+
+
+
+
+
+
+
+
